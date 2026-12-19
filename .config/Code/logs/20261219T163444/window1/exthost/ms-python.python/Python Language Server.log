@@ -1,0 +1,52 @@
+2026-12-19 16:35:01.009 [info] Client: Updating workspace folders: added=[file:///home/s41543156/homework], removed=[]
+2026-12-19 16:35:01.417 [info] Client: Pylance client (2026.4.1) started with python extension (2026.14.0)
+2026-12-19 16:35:03.164 [info] (5365): Server root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-19 16:35:03.172 [info] (5365): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-19 16:35:03.172 [info] (5365): Starting service instance "homework" for workspace "/home/s41543156/homework"
+2026-12-19 16:35:07.097 [info] (5365): Loading background bundle file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/s41543156/homework...
+2026-12-19 16:35:07.284 [info] (5365): Starting service instance "homework" for workspace "/home/s41543156/homework"
+2026-12-19 16:35:07.285 [info] (5365): Loading background bundle file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/s41543156/homework...
+2026-12-19 16:35:07.466 [info] (5365): Starting Mcp server id:41931 ...
+2026-12-19 16:35:07.693 [info] (5365): FG(homework): Setting environmentName for service "homework": "Python 3.10.12"
+2026-12-19 16:35:07.732 [info] (5365): FG(homework): Setting pythonPath for service "homework": "/usr/bin/python3"
+2026-12-19 16:35:07.736 [info] (5365): FG(homework): No include entries specified; assuming /home/s41543156/homework
+2026-12-19 16:35:07.736 [info] (5365): FG(homework): Auto-excluding **/node_modules
+2026-12-19 16:35:07.736 [info] (5365): FG(homework): Auto-excluding **/__pycache__
+2026-12-19 16:35:07.736 [info] (5365): FG(homework): Auto-excluding **/.*
+2026-12-19 16:35:07.736 [info] (5365): FG(homework): Auto-excluding **/__editable__.*
+2026-12-19 16:35:07.939 [info] (5365): FG(homework): Assuming Python version 3.10.12.final.0
+2026-12-19 16:35:08.498 [info] (5365): Settings have not changed. Skipping update.
+2026-12-19 16:35:08.526 [info] (5365): FG(homework): Setting environmentName for service "homework": "Python 3.10.12"
+2026-12-19 16:35:08.527 [info] (5365): FG(homework): Setting pythonPath for service "homework": "/usr/bin/python3"
+2026-12-19 16:35:08.527 [info] (5365): FG(homework): No include entries specified; assuming /home/s41543156/homework
+2026-12-19 16:35:08.527 [info] (5365): FG(homework): Auto-excluding **/node_modules
+2026-12-19 16:35:08.527 [info] (5365): FG(homework): Auto-excluding **/__pycache__
+2026-12-19 16:35:08.527 [info] (5365): FG(homework): Auto-excluding **/.*
+2026-12-19 16:35:08.527 [info] (5365): FG(homework): Auto-excluding **/__editable__.*
+2026-12-19 16:35:08.630 [info] (5365): FG(homework): Assuming Python version 3.10.12.final.0
+2026-12-19 16:35:08.839 [info] (5365): FG(homework): Found 2 source files
+2026-12-19 16:35:08.884 [info] (5365): Settings have not changed. Skipping update.
+2026-12-19 16:35:08.896 [info] (5365): Starting service instance "homework" for workspace "/home/s41543156/homework"
+2026-12-19 16:35:08.896 [info] (5365): Loading background bundle file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/s41543156/homework...
+2026-12-19 16:35:10.147 [info] (5365): PQ(homework): Priority queue background worker(4) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-19 16:35:10.147 [info] (5365): PQ(homework): Priority queue background worker(4) started
+2026-12-19 16:35:10.438 [info] (5365): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-19 16:35:10.906 [info] (5365): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-12-19 16:35:11.086 [info] (5365): FG(homework): Setting environmentName for service "homework": "Python 3.10.12"
+2026-12-19 16:35:11.086 [info] (5365): FG(homework): Setting pythonPath for service "homework": "/usr/bin/python3"
+2026-12-19 16:35:11.086 [info] (5365): FG(homework): No include entries specified; assuming /home/s41543156/homework
+2026-12-19 16:35:11.087 [info] (5365): FG(homework): Auto-excluding **/node_modules
+2026-12-19 16:35:11.087 [info] (5365): FG(homework): Auto-excluding **/__pycache__
+2026-12-19 16:35:11.087 [info] (5365): FG(homework): Auto-excluding **/.*
+2026-12-19 16:35:11.087 [info] (5365): FG(homework): Auto-excluding **/__editable__.*
+2026-12-19 16:35:11.201 [info] (5365): FG(homework): Assuming Python version 3.10.12.final.0
+2026-12-19 16:35:11.501 [info] (5365): FG(homework): Found 2 source files
+2026-12-19 16:35:12.546 [info] (5365): PQ(homework): Priority queue background worker(6) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-19 16:35:12.547 [info] (5365): PQ(homework): Priority queue background worker(6) started
+2026-12-19 16:35:13.294 [info] (5365): FG(homework): IDX(homework): Indexer background runner(7) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-19 16:35:13.301 [info] (5365): FG(homework): IDX(homework): Indexing(7) started
+2026-12-19 16:35:15.165 [info] (5365): FG(homework): IDX(homework): scanned(7) 76 files over 1 exec env
+2026-12-19 16:35:15.541 [info] (5365): FG(homework): IDX(homework): indexed(7) 76 files over 1 exec env
+2026-12-19 16:35:15.942 [info] (5365): FG(homework): IDX(homework): scanned(7) 76 files over 1 exec env
+2026-12-19 16:35:16.110 [info] (5365): FG(homework): IDX(homework): indexed(7) 76 files over 1 exec env
+2026-12-19 16:35:16.122 [info] (5365): FG(homework): IDX(homework): Indexing finished(7).

@@ -1,0 +1,18 @@
+2026-12-19 16:34:54.844 [info] Experiment 'pythonSurveyNotification' is active
+2026-12-19 16:34:54.844 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-12-19 16:34:57.808 [info] [test-by-project] Activating project-based testing mode
+2026-12-19 16:34:57.808 [info] [test-by-project] Discovering projects for workspace: /home/s41543156/homework
+2026-12-19 16:34:57.809 [info] Native locator: Refresh started
+2026-12-19 16:34:57.809 [info] [test-by-project] Found 1 total Python projects from API
+2026-12-19 16:34:57.809 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-12-19 16:34:57.809 [info] [test-by-project] Creating adapter for: homework at file:///home/s41543156/homework
+2026-12-19 16:34:57.871 [info] [test-by-project] Registered 1 project(s) for /home/s41543156/homework
+2026-12-19 16:34:57.880 [info] [test-by-project] Activated 1 project(s) for /home/s41543156/homework
+2026-12-19 16:34:57.880 [info] [test-by-project] Subscribed to Python project changes
+2026-12-19 16:34:57.880 [info] [test-by-project] Subscribed to Python environment changes
+2026-12-19 16:34:58.217 [info] Active interpreter [/home/s41543156/homework]:  /usr/bin/python3
+2026-12-19 16:34:58.931 [info] > pyenv which python
+2026-12-19 16:34:58.931 [info] cwd: .
+2026-12-19 16:35:00.028 [info] Active interpreter [global]:  /usr/bin/python3
+2026-12-19 16:35:01.896 [info] Native locator: Refresh finished in 4089 ms
+2026-12-19 16:35:03.245 [info] Starting Pylance language server.

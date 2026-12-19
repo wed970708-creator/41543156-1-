@@ -1,0 +1,173 @@
+2026-12-19 16:34:46.628 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-19 16:34:46.701 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-19 16:34:47.415 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:34:48.284 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:34:48.343 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-19 16:34:49.198 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:34:49.785 [info] Started local extension host with pid 5080.
+2026-12-19 16:34:49.995 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=85356dcc-33da-426e-b7ac-a73212dbe848 requestId=1
+2026-12-19 16:34:50.081 [error] Extension 'github.copilot-chat' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): agentSessionsWorkspace
+agentsWindowConfiguration
+chatDebug
+chatHooks
+envIsConnectionMetered
+extensionsAny
+newSymbolNamesProvider
+interactive
+codeActionAI
+activeComment
+commentReveal
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+documentFiltersExclusive
+embeddings
+findTextInFiles
+findTextInFiles2
+languageModelToolSupportsModel
+findFiles2
+textSearchProvider
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+chatParticipantAdditions
+defaultChatParticipant
+contribSourceControlInputBoxMenu
+authLearnMore
+authIssuers
+testObserver
+aiTextSearchProvider
+chatParticipantPrivate
+chatProvider
+contribDebugCreateConfiguration
+chatReferenceDiagnostic
+textSearchProvider2
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelPricing
+inlineCompletionsAdditions
+chatStatusItem
+chatInputNotification
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+languageModelThinkingPart
+chatSessionsProvider
+devDeviceId
+contribEditorContentMenu
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+environmentPower
+terminalTitle
+toolInvocationApproveCombination
+chatSessionCustomizationProvider
+product.json (WINS): agentSessionsWorkspace
+agentsWindowConfiguration
+interactive
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+chatParticipantAdditions
+defaultChatParticipant
+embeddings
+chatProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+codeActionAI
+findTextInFiles
+findTextInFiles2
+textSearchProvider
+textSearchProvider2
+activeComment
+commentReveal
+contribSourceControlInputBoxMenu
+contribCommentEditorActionsMenu
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+extensionAffinity
+newSymbolNamesProvider
+findFiles2
+chatReferenceDiagnostic
+extensionsAny
+authLearnMore
+testObserver
+aiTextSearchProvider
+documentFiltersExclusive
+chatParticipantPrivate
+contribDebugCreateConfiguration
+inlineCompletionsAdditions
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelThinkingPart
+languageModelToolSupportsModel
+chatStatusItem
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+chatSessionsProvider
+chatSessionCustomizationProvider
+devDeviceId
+contribEditorContentMenu
+tokenInformation
+toolInvocationApproveCombination
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+chatHooks
+chatDebug
+envIsConnectionMetered
+environmentPower
+terminalTitle
+languageModelPricing
+chatInputNotification
+DELTA: authIssuers
+2026-12-19 16:34:50.863 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=85356dcc-33da-426e-b7ac-a73212dbe848 durationMs=4140
+2026-12-19 16:34:50.865 [info] [AgentHost:renderer] Protocol connection established; clientId=85356dcc-33da-426e-b7ac-a73212dbe848
+2026-12-19 16:34:51.717 [info] [RemoteAgentHostProtocol] Mirroring configuration to host root config from DEFAULT: artifactTools=true (chat.artifactTools.enabled), autoAttachPullRequests=false (chat.agentHost.experimental.autoAttachPullRequests), copilotMultiRootEnabled=true (chat.agentHost.copilotAgent.multiRootEnabled), claudeMultiRootEnabled=true (chat.agentHost.claudeAgent.multiRootEnabled), codexMultiRootEnabled=true (chat.agentHost.codexAgent.multiRootEnabled), byokModelsEnabled=true (chat.agentHost.byokModels.enabled), codexAgentEnabled=true (chat.agentHost.codexAgent.enabled), skillCharBudget=30000 (chat.copilot.skillCharBudget)
+2026-12-19 16:34:52.028 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-19 16:34:54.891 [error] [Extension Host] (node:5080) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-12-19 16:34:57.204 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-19 16:35:00.078 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-19 16:35:00.282 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-19 16:35:00.785 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-19 16:35:01.480 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-19 16:35:01.617 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-19 16:35:02.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-19 16:35:02.153 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-19 16:35:02.156 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:02.188 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:02.269 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:02.577 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-12-19 16:35:03.103 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:06.193 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-19 16:35:06.306 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-19 16:35:06.602 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-19 16:35:06.849 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-19 16:35:06.869 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-19 16:35:06.889 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-19 16:35:08.133 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:08.263 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:08.531 [info] [perf] Render performance baseline is 63ms
+2026-12-19 16:35:10.221 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:16.680 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-19 16:35:38.840 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjJjMGY1MDYtYzlmOC00NTY1LTg1MTItOTQxYTBhYWQyNmM0" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
