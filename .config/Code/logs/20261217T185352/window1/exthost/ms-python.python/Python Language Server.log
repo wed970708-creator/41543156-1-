@@ -1,0 +1,73 @@
+2026-12-17 18:54:11.709 [info] Client: Pylance client (2026.4.1) started with python extension (2026.14.0)
+2026-12-17 18:54:13.273 [info] (4584): Server root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-17 18:54:13.276 [info] (4584): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-17 18:54:13.289 [info] (4584): Starting service instance "my_project" for workspace "/home/s41543156/my_project"
+2026-12-17 18:54:15.462 [info] (4584): Loading background bundle file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/s41543156/my_project...
+2026-12-17 18:54:15.700 [info] (4584): Starting Mcp server id:42531 ...
+2026-12-17 18:54:15.774 [info] (4584): FG(my_project): Setting environmentName for service "my_project": "Python 3.10.12"
+2026-12-17 18:54:15.775 [info] (4584): FG(my_project): Setting pythonPath for service "my_project": "/usr/bin/python3"
+2026-12-17 18:54:15.775 [info] (4584): FG(my_project): No include entries specified; assuming /home/s41543156/my_project
+2026-12-17 18:54:15.779 [info] (4584): FG(my_project): Auto-excluding **/node_modules
+2026-12-17 18:54:15.780 [info] (4584): FG(my_project): Auto-excluding **/__pycache__
+2026-12-17 18:54:15.780 [info] (4584): FG(my_project): Auto-excluding **/.*
+2026-12-17 18:54:15.780 [info] (4584): FG(my_project): Auto-excluding **/__editable__.*
+2026-12-17 18:54:15.933 [info] (4584): FG(my_project): Assuming Python version 3.10.12.final.0
+2026-12-17 18:54:16.625 [info] (4584): FG(my_project): Found 1 source file
+2026-12-17 18:54:16.661 [info] (4584): Settings have not changed. Skipping update.
+2026-12-17 18:54:17.454 [info] (4584): PQ(my_project): Priority queue background worker(2) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-17 18:54:17.454 [info] (4584): PQ(my_project): Priority queue background worker(2) started
+2026-12-17 18:54:17.454 [info] (4584): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-17 18:54:17.581 [info] (4584): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-12-17 18:54:19.111 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(3) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-17 18:54:19.497 [info] (4584): FG(my_project): IDX(my_project): Indexing(3) started
+2026-12-17 18:54:20.884 [info] (4584): BG(my_project): Long operation: SemanticTokens range 0:0 - 5:0 at file:///home/s41543156/my_project/main.py (2079ms)
+2026-12-17 18:54:21.780 [info] (4584): FG(my_project): IDX(my_project): Long operation: scan packages file:///home/s41543156/my_project (2591ms)
+2026-12-17 18:54:21.782 [info] (4584): FG(my_project): IDX(my_project): scanned(3) 76 files over 1 exec env
+2026-12-17 18:54:23.445 [info] (4584): FG(my_project): IDX(my_project): indexed(3) 76 files over 1 exec env
+2026-12-17 18:54:23.504 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(3).
+2026-12-17 19:26:44.480 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(4) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:26:44.481 [info] (4584): FG(my_project): IDX(my_project): Indexing(4) started
+2026-12-17 19:26:44.966 [info] (4584): FG(my_project): IDX(my_project): scanned(4) 76 files over 1 exec env
+2026-12-17 19:26:45.894 [info] (4584): FG(my_project): IDX(my_project): indexed(4) 76 files over 1 exec env
+2026-12-17 19:26:45.925 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(4).
+2026-12-17 19:28:03.992 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(5) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:28:03.993 [info] (4584): FG(my_project): IDX(my_project): Indexing(5) started
+2026-12-17 19:28:04.439 [info] (4584): FG(my_project): IDX(my_project): scanned(5) 76 files over 1 exec env
+2026-12-17 19:28:04.798 [info] (4584): FG(my_project): IDX(my_project): indexed(5) 76 files over 1 exec env
+2026-12-17 19:28:04.877 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(5).
+2026-12-17 19:38:11.811 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(6) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:38:11.811 [info] (4584): FG(my_project): IDX(my_project): Indexing(6) started
+2026-12-17 19:38:16.440 [info] (4584): FG(my_project): IDX(my_project): scanned(6) 76 files over 1 exec env
+2026-12-17 19:38:17.931 [info] (4584): FG(my_project): IDX(my_project): indexed(6) 76 files over 1 exec env
+2026-12-17 19:38:17.955 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(6).
+2026-12-17 19:41:15.535 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(7) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:41:15.693 [info] (4584): FG(my_project): IDX(my_project): Indexing(7) started
+2026-12-17 19:41:16.655 [info] (4584): FG(my_project): IDX(my_project): scanned(7) 76 files over 1 exec env
+2026-12-17 19:41:17.255 [info] (4584): FG(my_project): IDX(my_project): indexed(7) 76 files over 1 exec env
+2026-12-17 19:41:17.363 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(7).
+2026-12-17 19:43:29.462 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(8) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:43:29.464 [info] (4584): FG(my_project): IDX(my_project): Indexing(8) started
+2026-12-17 19:43:30.254 [info] (4584): FG(my_project): IDX(my_project): scanned(8) 76 files over 1 exec env
+2026-12-17 19:43:30.529 [info] (4584): FG(my_project): IDX(my_project): indexed(8) 76 files over 1 exec env
+2026-12-17 19:43:30.559 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(8).
+2026-12-17 19:49:52.255 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(9) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:49:52.257 [info] (4584): FG(my_project): IDX(my_project): Indexing(9) started
+2026-12-17 19:49:54.889 [info] (4584): FG(my_project): IDX(my_project): Long operation: scan packages file:///home/s41543156/my_project (2502ms)
+2026-12-17 19:49:54.901 [info] (4584): FG(my_project): IDX(my_project): scanned(9) 76 files over 1 exec env
+2026-12-17 19:49:55.314 [info] (4584): FG(my_project): IDX(my_project): indexed(9) 76 files over 1 exec env
+2026-12-17 19:49:55.327 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(9).
+2026-12-17 19:50:58.019 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(10) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:50:58.019 [info] (4584): FG(my_project): IDX(my_project): Indexing(10) started
+2026-12-17 19:50:58.517 [info] (4584): FG(my_project): IDX(my_project): scanned(10) 76 files over 1 exec env
+2026-12-17 19:50:58.852 [info] (4584): FG(my_project): IDX(my_project): indexed(10) 76 files over 1 exec env
+2026-12-17 19:50:58.905 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(10).
+2026-12-17 19:53:09.622 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(11) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:53:09.622 [info] (4584): FG(my_project): IDX(my_project): Indexing(11) started
+2026-12-17 19:53:10.133 [info] (4584): FG(my_project): IDX(my_project): scanned(11) 76 files over 1 exec env
+2026-12-17 19:53:10.458 [info] (4584): FG(my_project): IDX(my_project): indexed(11) 76 files over 1 exec env
+2026-12-17 19:53:10.598 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(11).
+2026-12-17 19:57:09.478 [info] (4584): FG(my_project): IDX(my_project): Indexer background runner(12) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (refresh)
+2026-12-17 19:57:09.479 [info] (4584): FG(my_project): IDX(my_project): Indexing(12) started
+2026-12-17 19:57:10.664 [info] (4584): FG(my_project): IDX(my_project): scanned(12) 76 files over 1 exec env
+2026-12-17 19:57:11.009 [info] (4584): FG(my_project): IDX(my_project): indexed(12) 76 files over 1 exec env
+2026-12-17 19:57:11.038 [info] (4584): FG(my_project): IDX(my_project): Indexing finished(12).

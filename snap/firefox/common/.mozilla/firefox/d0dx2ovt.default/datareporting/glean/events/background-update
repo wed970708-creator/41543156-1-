@@ -1,0 +1,2 @@
+{"timestamp":685888,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","experiment":"fx-accounts-ping-release-rollout-2","glean_timestamp":"1797663442199","branch":"control"}}
+{"timestamp":686007,"category":"nimbus_events","name":"enrollment","extra":{"experiment":"long-term-holdback-2026-growth-desktop","experiment_type":"nimbus","branch":"delivery","glean_timestamp":"1797663442318"}}

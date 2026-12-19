@@ -1,0 +1,6 @@
+2026-12-19 15:47:06.242 [info] [node-compile-cache] pty-host: packaged cache inactive (status: disabled, configured: /snap/code/268/usr/share/code/resources/app/node-compile-cache/pty-host, active: none)
+2026-12-19 15:47:06.243 [info] Revived process, old id 4c1f2b0961bafa5ba41051133c6d0276-2 -> new id 1
+2026-12-19 15:47:07.115 [info] Expanding terminal instance, old id 4c1f2b0961bafa5ba41051133c6d0276-2 -> new id 1
+2026-12-19 15:47:11.774 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-12-19 15:47:11.774 [info] Persistent process reconnection "1"
+2026-12-19 15:47:12.136 [info] Persistent process "1": Replaying 248 chars and 1 size events

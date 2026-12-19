@@ -1,0 +1,24 @@
+2026-12-17 18:56:48.953 [info] Getting Manifest... ms-python.python
+2026-12-17 18:56:49.377 [info] Installing extension: ms-python.python {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json","path":"/home/s41543156/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.141.0","date":"2026-10-06T10:15:52+02:00"}}
+2026-12-17 18:56:54.275 [info] Getting Manifest... ms-python.vscode-pylance
+2026-12-17 18:56:54.307 [info] Getting Manifest... ms-python.debugpy
+2026-12-17 18:56:54.337 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-12-17 18:56:54.381 [info] Installing extension: ms-python.vscode-pylance {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json","path":"/home/s41543156/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.141.0","date":"2026-10-06T10:15:52+02:00"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-12-17 18:56:54.382 [info] Installing extension: ms-python.debugpy {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json","path":"/home/s41543156/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.141.0","date":"2026-10-06T10:15:52+02:00"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-12-17 18:56:54.382 [info] Installing extension: ms-python.vscode-python-envs {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json","path":"/home/s41543156/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.141.0","date":"2026-10-06T10:15:52+02:00"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-12-17 18:57:00.908 [info] Extension signature verification result for ms-python.vscode-python-envs: Success. Internal Code: 0. Executed: true. Duration: 3180ms.
+2026-12-17 18:57:01.947 [info] Extracted extension to file:///home/s41543156/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64: ms-python.vscode-python-envs
+2026-12-17 18:57:02.030 [info] Renamed to /home/s41543156/.vscode/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64
+2026-12-17 18:57:08.557 [info] Extension signature verification result for ms-python.debugpy: Success. Internal Code: 0. Executed: true. Duration: 4506ms.
+2026-12-17 18:57:11.338 [info] Extension signature verification result for ms-python.python: Success. Internal Code: 0. Executed: true. Duration: 4021ms.
+2026-12-17 18:57:13.317 [info] Extension signature verification result for ms-python.vscode-pylance: Success. Internal Code: 0. Executed: true. Duration: 3346ms.
+2026-12-17 18:57:16.280 [info] Extracted extension to file:///home/s41543156/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64: ms-python.debugpy
+2026-12-17 18:57:16.453 [info] Renamed to /home/s41543156/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64
+2026-12-17 18:57:25.027 [info] Extracted extension to file:///home/s41543156/.vscode/extensions/ms-python.python-2026.14.0-linux-x64: ms-python.python
+2026-12-17 18:57:25.341 [info] Renamed to /home/s41543156/.vscode/extensions/ms-python.python-2026.14.0-linux-x64
+2026-12-17 18:57:35.520 [info] Extracted extension to file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1: ms-python.vscode-pylance
+2026-12-17 18:57:36.180 [info] Renamed to /home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1
+2026-12-17 18:57:36.316 [info] Extension installed successfully: ms-python.vscode-python-envs vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json
+2026-12-17 18:57:36.319 [info] Extension installed successfully: ms-python.debugpy vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json
+2026-12-17 18:57:36.319 [info] Extension installed successfully: ms-python.python vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json
+2026-12-17 18:57:36.319 [info] Extension installed successfully: ms-python.vscode-pylance vscode-userdata:/home/s41543156/.vscode/extensions/extensions.json

@@ -1,0 +1,276 @@
+2026-12-17 18:53:26.598 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-17 18:53:26.632 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-12-17 18:53:27.183 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:27.980 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjEyN2VjNzctNGM0Zi00MTA4LWFjZTctNGY3Njc5MTJmY2Fk" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:28.100 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-12-17 18:53:28.380 [info] Started local extension host with pid 4542.
+2026-12-17 18:53:28.446 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=b75eeaca-a719-47da-8c17-583cecef50c5 requestId=1
+2026-12-17 18:53:28.521 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=b75eeaca-a719-47da-8c17-583cecef50c5 durationMs=1879
+2026-12-17 18:53:28.540 [info] [AgentHost:renderer] Protocol connection established; clientId=b75eeaca-a719-47da-8c17-583cecef50c5
+2026-12-17 18:53:28.938 [info] Started initializing default profile extensions in extensions installation folder. file:///home/s41543156/.vscode/extensions
+2026-12-17 18:53:29.676 [info] [RemoteAgentHostProtocol] Mirroring configuration to host root config from DEFAULT: artifactTools=true (chat.artifactTools.enabled), autoAttachPullRequests=false (chat.agentHost.experimental.autoAttachPullRequests), copilotMultiRootEnabled=true (chat.agentHost.copilotAgent.multiRootEnabled), claudeMultiRootEnabled=true (chat.agentHost.claudeAgent.multiRootEnabled), codexMultiRootEnabled=true (chat.agentHost.codexAgent.multiRootEnabled), byokModelsEnabled=true (chat.agentHost.byokModels.enabled), codexAgentEnabled=true (chat.agentHost.codexAgent.enabled), skillCharBudget=30000 (chat.copilot.skillCharBudget)
+2026-12-17 18:53:30.015 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-17 18:53:30.168 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/s41543156/.vscode/extensions
+2026-12-17 18:53:30.225 [error] Extension 'github.copilot-chat' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): agentSessionsWorkspace
+agentsWindowConfiguration
+chatDebug
+chatHooks
+envIsConnectionMetered
+extensionsAny
+newSymbolNamesProvider
+interactive
+codeActionAI
+activeComment
+commentReveal
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+documentFiltersExclusive
+embeddings
+findTextInFiles
+findTextInFiles2
+languageModelToolSupportsModel
+findFiles2
+textSearchProvider
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+chatParticipantAdditions
+defaultChatParticipant
+contribSourceControlInputBoxMenu
+authLearnMore
+authIssuers
+testObserver
+aiTextSearchProvider
+chatParticipantPrivate
+chatProvider
+contribDebugCreateConfiguration
+chatReferenceDiagnostic
+textSearchProvider2
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelPricing
+inlineCompletionsAdditions
+chatStatusItem
+chatInputNotification
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+languageModelThinkingPart
+chatSessionsProvider
+devDeviceId
+contribEditorContentMenu
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+environmentPower
+terminalTitle
+toolInvocationApproveCombination
+chatSessionCustomizationProvider
+product.json (WINS): agentSessionsWorkspace
+agentsWindowConfiguration
+interactive
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+chatParticipantAdditions
+defaultChatParticipant
+embeddings
+chatProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+codeActionAI
+findTextInFiles
+findTextInFiles2
+textSearchProvider
+textSearchProvider2
+activeComment
+commentReveal
+contribSourceControlInputBoxMenu
+contribCommentEditorActionsMenu
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+extensionAffinity
+newSymbolNamesProvider
+findFiles2
+chatReferenceDiagnostic
+extensionsAny
+authLearnMore
+testObserver
+aiTextSearchProvider
+documentFiltersExclusive
+chatParticipantPrivate
+contribDebugCreateConfiguration
+inlineCompletionsAdditions
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelThinkingPart
+languageModelToolSupportsModel
+chatStatusItem
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+chatSessionsProvider
+chatSessionCustomizationProvider
+devDeviceId
+contribEditorContentMenu
+tokenInformation
+toolInvocationApproveCombination
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+chatHooks
+chatDebug
+envIsConnectionMetered
+environmentPower
+terminalTitle
+languageModelPricing
+chatInputNotification
+DELTA: authIssuers
+2026-12-17 18:53:32.573 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.577 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.635 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.739 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.768 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.769 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.769 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.770 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.772 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.772 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.774 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.783 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.783 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.790 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.792 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.794 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.795 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.797 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.798 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.799 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.799 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.842 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.843 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.843 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.844 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.868 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.870 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.881 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.881 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.881 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.882 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.883 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.883 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.883 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.883 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.885 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.886 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.886 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.886 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.917 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.917 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.918 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.918 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.934 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.935 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.936 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.946 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.946 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.947 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.969 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.970 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.970 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.970 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.970 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:32.970 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-17 18:53:32.990 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.990 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:32.990 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.017 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.018 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.018 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.018 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.019 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.019 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.019 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.019 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.020 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.032 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.040 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.040 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.054 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.055 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.055 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.055 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.055 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.055 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.055 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.056 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.056 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.056 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.058 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.058 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.059 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.059 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.064 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjEyN2VjNzctNGM0Zi00MTA4LWFjZTctNGY3Njc5MTJmY2Fk" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:33.114 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjEyN2VjNzctNGM0Zi00MTA4LWFjZTctNGY3Njc5MTJmY2Fk" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:33.171 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjEyN2VjNzctNGM0Zi00MTA4LWFjZTctNGY3Njc5MTJmY2Fk" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:33.268 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-12-17 18:53:33.300 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.516 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.519 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjEyN2VjNzctNGM0Zi00MTA4LWFjZTctNGY3Njc5MTJmY2Fk" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:33.652 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.663 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.669 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.679 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.680 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.682 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.684 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.685 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:33.687 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-12-17 18:53:33.690 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-12-17 18:53:34.092 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="local" conversationKey="vscode-chat-session://local/YjEyN2VjNzctNGM0Zi00MTA4LWFjZTctNGY3Njc5MTJmY2Fk" modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-12-17 18:53:34.980 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-17 18:53:35.109 [info] [perf] Render performance baseline is 29ms

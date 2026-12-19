@@ -1,0 +1,25 @@
+2026-12-19 15:47:18.042 [info] Client: Pylance client (2026.4.1) started with python extension (2026.14.0)
+2026-12-19 15:47:20.483 [info] (5383): Server root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-19 15:47:20.495 [info] (5383): Pylance language server 2026.4.1 (pyright version 1.1.414, commit 0653de23) starting
+2026-12-19 15:47:20.496 [info] (5383): Starting service instance "homework" for workspace "/home/s41543156/homework"
+2026-12-19 15:47:24.188 [info] (5383): Loading background bundle file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist/copilot-background.bundle.js into file:///home/s41543156/homework...
+2026-12-19 15:47:24.504 [info] (5383): Starting Mcp server id:46845 ...
+2026-12-19 15:47:24.792 [info] (5383): FG(homework): Setting environmentName for service "homework": "Python 3.10.12"
+2026-12-19 15:47:24.794 [info] (5383): FG(homework): Setting pythonPath for service "homework": "/usr/bin/python3"
+2026-12-19 15:47:24.794 [info] (5383): FG(homework): No include entries specified; assuming /home/s41543156/homework
+2026-12-19 15:47:24.796 [info] (5383): FG(homework): Auto-excluding **/node_modules
+2026-12-19 15:47:24.796 [info] (5383): FG(homework): Auto-excluding **/__pycache__
+2026-12-19 15:47:24.799 [info] (5383): FG(homework): Auto-excluding **/.*
+2026-12-19 15:47:24.804 [info] (5383): FG(homework): Auto-excluding **/__editable__.*
+2026-12-19 15:47:24.881 [info] (5383): FG(homework): Assuming Python version 3.10.12.final.0
+2026-12-19 15:47:25.857 [info] (5383): FG(homework): Found 2 source files
+2026-12-19 15:47:25.972 [info] (5383): Settings have not changed. Skipping update.
+2026-12-19 15:47:27.191 [info] (5383): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-12-19 15:47:27.300 [info] (5383): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-12-19 15:47:27.392 [info] (5383): PQ(homework): Priority queue background worker(2) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist
+2026-12-19 15:47:27.393 [info] (5383): PQ(homework): Priority queue background worker(2) started
+2026-12-19 15:47:28.545 [info] (5383): FG(homework): IDX(homework): Indexer background runner(3) root directory: file:///home/s41543156/.vscode/extensions/ms-python.vscode-pylance-2026.4.1/dist (index)
+2026-12-19 15:47:28.565 [info] (5383): FG(homework): IDX(homework): Indexing(3) started
+2026-12-19 15:47:30.675 [info] (5383): FG(homework): IDX(homework): scanned(3) 76 files over 1 exec env
+2026-12-19 15:47:32.151 [info] (5383): FG(homework): IDX(homework): indexed(3) 76 files over 1 exec env
+2026-12-19 15:47:32.196 [info] (5383): FG(homework): IDX(homework): Indexing finished(3).

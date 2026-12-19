@@ -1,0 +1,2 @@
+{"timestamp":686960,"category":"browser.usage","name":"interaction","extra":{"source":"nav-bar","glean_timestamp":"1797663443271","widget_id":"text-action-paste","flow_id":"{81835c30-65b5-40be-bc6b-0a6578b83eb0}"}}
+{"timestamp":694885,"category":"browser.usage","name":"interaction","extra":{"source":"tabs-bar","glean_timestamp":"1797663451196","widget_id":"browser-window-minimize-button","flow_id":"{81835c30-65b5-40be-bc6b-0a6578b83eb0}"}}
