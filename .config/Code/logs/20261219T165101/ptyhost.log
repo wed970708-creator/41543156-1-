@@ -1,0 +1,21 @@
+2026-12-19 16:51:04.967 [info] [node-compile-cache] pty-host: packaged cache inactive (status: disabled, configured: /snap/code/268/usr/share/code/resources/app/node-compile-cache/pty-host, active: none)
+2026-12-19 16:51:05.094 [info] Revived process, old id 4c1f2b0961bafa5ba41051133c6d0276-1 -> new id 1
+2026-12-19 16:51:05.094 [info] Revived process, old id 4c1f2b0961bafa5ba41051133c6d0276-2 -> new id 2
+2026-12-19 16:51:05.094 [info] Revived process, old id 4c1f2b0961bafa5ba41051133c6d0276-3 -> new id 3
+2026-12-19 16:51:05.094 [info] Revived process, old id 4c1f2b0961bafa5ba41051133c6d0276-5 -> new id 4
+2026-12-19 16:51:06.127 [info] Expanding terminal instance, old id 4c1f2b0961bafa5ba41051133c6d0276-1 -> new id 1
+2026-12-19 16:51:06.127 [info] Expanding terminal instance, old id 4c1f2b0961bafa5ba41051133c6d0276-2 -> new id 2
+2026-12-19 16:51:06.127 [info] Expanding terminal instance, old id 4c1f2b0961bafa5ba41051133c6d0276-3 -> new id 3
+2026-12-19 16:51:06.133 [info] Expanding terminal instance, old id 4c1f2b0961bafa5ba41051133c6d0276-5 -> new id 4
+2026-12-19 16:51:12.218 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-12-19 16:51:12.218 [info] Persistent process reconnection "1"
+2026-12-19 16:51:12.219 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-12-19 16:51:12.220 [info] Persistent process reconnection "2"
+2026-12-19 16:51:12.221 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-12-19 16:51:12.221 [info] Persistent process reconnection "3"
+2026-12-19 16:51:12.225 [warning] Persistent process "4": Process had no disconnect runners but was an orphan
+2026-12-19 16:51:12.225 [info] Persistent process reconnection "4"
+2026-12-19 16:51:12.451 [info] Persistent process "1": Replaying 686 chars and 1 size events
+2026-12-19 16:51:13.103 [info] Persistent process "2": Replaying 464 chars and 1 size events
+2026-12-19 16:51:13.166 [info] Persistent process "3": Replaying 357 chars and 1 size events
+2026-12-19 16:51:13.184 [info] Persistent process "4": Replaying 248 chars and 1 size events

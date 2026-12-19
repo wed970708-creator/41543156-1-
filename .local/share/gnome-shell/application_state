@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
 <application-state>
   <context id="">
-    <application id="firefox_firefox.desktop" score="1" last-seen="1797663451"/>
-    <application id="org.gnome.Nautilus.desktop" score="42" last-seen="1797667693"/>
-    <application id="code_code.desktop" score="53" last-seen="1797667918"/>
-    <application id="org.gnome.Terminal.desktop" score="669" last-seen="1797668593"/>
     <application id="snap-store_snap-store.desktop" score="0" last-seen="1797662910"/>
-    <application id="org.gnome.gedit.desktop" score="271" last-seen="1797668602"/>
+    <application id="firefox_firefox.desktop" score="1" last-seen="1797663451"/>
+    <application id="org.gnome.Nautilus.desktop" score="42" last-seen="1797669190"/>
+    <application id="org.gnome.Terminal.desktop" score="719" last-seen="1797669731"/>
+    <application id="code_code.desktop" score="59" last-seen="1797669339"/>
+    <application id="org.gnome.gedit.desktop" score="284" last-seen="1797669739"/>
   </context>
 </application-state>

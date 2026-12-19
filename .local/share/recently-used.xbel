@@ -59,7 +59,7 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///media/sf_shared/%E6%96%B0%E5%A2%9E%20%E6%96%87%E5%AD%97%E6%96%87%E4%BB%B6.txt" added="2026-12-19T07:04:47.356555Z" modified="2026-12-19T08:37:31.892724Z" visited="2026-12-19T07:04:47.356556Z">
+  <bookmark href="file:///media/sf_shared/%E6%96%B0%E5%A2%9E%20%E6%96%87%E5%AD%97%E6%96%87%E4%BB%B6.txt" added="2026-12-19T07:04:47.356555Z" modified="2026-12-19T08:53:29.541514Z" visited="2026-12-19T07:04:47.356556Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/plain"/>
@@ -67,8 +67,8 @@
           <bookmark:group>gedit</bookmark:group>
         </bookmark:groups>
         <bookmark:applications>
-          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-19T08:37:31.892722Z" count="32"/>
-          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gedit %U&apos;" modified="2026-12-19T08:33:01.590616Z" count="2"/>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-19T08:53:29.541513Z" count="43"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gedit %U&apos;" modified="2026-12-19T08:48:57.721565Z" count="3"/>
         </bookmark:applications>
       </metadata>
     </info>
@@ -104,6 +104,21 @@
         <mime:mime-type type="image/png"/>
         <bookmark:applications>
           <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2026-12-19T08:27:12.009795Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/s41543156/%E5%9C%96%E7%89%87/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7/%E8%9E%A2%E5%B9%95%E5%BF%AB%E7%85%A7%202026-12-19%2016-45-24.png" added="2026-12-19T08:45:24.651290Z" modified="2026-12-19T08:45:31.386600Z" visited="2026-12-19T08:45:24.651291Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gnome-shell %u&apos;" modified="2026-12-19T08:45:24.651292Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-12-19T08:45:30.376692Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-12-19T08:45:31.386599Z" count="1"/>
         </bookmark:applications>
       </metadata>
     </info>
