@@ -1,0 +1,13 @@
+2026-12-19 16:10:40.174 [info] [node-compile-cache] main: packaged cache inactive (status: disabled, configured: /snap/code/268/usr/share/code/resources/app/node-compile-cache/main, active: none)
+2026-12-19 16:10:40.174 [info] StorageMainService: creating application shared storage
+2026-12-19 16:10:40.174 [info] update#setState idle
+2026-12-19 16:10:40.203 [info] [shared storage] Creating shared storage database at '/home/s41543156/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-12-19 16:10:40.203 [info] [shared storage] Initializing fallback application storage (path: /home/s41543156/.config/Code/User/globalStorage/state.vscdb)
+2026-12-19 16:10:40.387 [info] [shared storage] Fallback application storage initialized with 96 items
+2026-12-19 16:10:41.684 [info] AgentHostProcessManager: agent host started
+2026-12-19 16:10:42.930 [error] [AgentHost:stderr] (node:5012) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-12-19 16:11:09.784 [info] update#setState checking for updates
+2026-12-19 16:11:09.790 [info] update#setState idle
+2026-12-19 16:11:56.774 [info] Extension host with pid 5055 exited with code: 0, signal: unknown.

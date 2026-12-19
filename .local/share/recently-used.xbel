@@ -59,7 +59,7 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///media/sf_shared/%E6%96%B0%E5%A2%9E%20%E6%96%87%E5%AD%97%E6%96%87%E4%BB%B6.txt" added="2026-12-19T07:04:47.356555Z" modified="2026-12-19T07:52:44.334600Z" visited="2026-12-19T07:04:47.356556Z">
+  <bookmark href="file:///media/sf_shared/%E6%96%B0%E5%A2%9E%20%E6%96%87%E5%AD%97%E6%96%87%E4%BB%B6.txt" added="2026-12-19T07:04:47.356555Z" modified="2026-12-19T08:14:53.556125Z" visited="2026-12-19T07:04:47.356556Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="text/plain"/>
@@ -67,7 +67,7 @@
           <bookmark:group>gedit</bookmark:group>
         </bookmark:groups>
         <bookmark:applications>
-          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-19T07:52:44.334598Z" count="18"/>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-19T08:14:53.556123Z" count="24"/>
           <bookmark:application name="org.gnome.Nautilus" exec="&apos;gedit %U&apos;" modified="2026-12-19T07:32:50.121700Z" count="1"/>
         </bookmark:applications>
       </metadata>
